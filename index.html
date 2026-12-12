@@ -34,6 +34,7 @@ main{max-width:1120px;margin:26px auto;padding:0 16px 42px}.panel{background:var
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script>
 const $=id=>document.getElementById(id);let cities=[],dist=[],routes=[],pos=0,bestDist=Infinity,bestPath=null,timer=null,running=false,paused=false,leafletMap=null,cityMarkers=[],routeLine=null,bestLine=null;
+const names=['A','B','C','D','E','F','G','H'];
 const cityData=[
 {name:'Jakarta',lat:-6.2088,lon:106.8456},{name:'Bandung',lat:-6.9175,lon:107.6191},
 {name:'Cirebon',lat:-6.7320,lon:108.5523},{name:'Semarang',lat:-6.9667,lon:110.4167},
